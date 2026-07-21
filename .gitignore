@@ -1,0 +1,40 @@
+# Never commit live credentials
+secrets.yaml
+.env
+.env.*
+
+# Generated URL caches (contain org-specific one-time authorization links)
+sso_authorize_urls*.txt
+sso_authorize_urls*.html
+
+# Local working context (not shared)
+CLAUDE.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments (all common names)
+env/
+venv/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# macOS
+.DS_Store
+._*
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*~
